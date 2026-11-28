@@ -4,8 +4,8 @@
   "start_url": "./directiva.html",
   "scope": "./",
   "display": "browser",
-  "background_color": "#fbf3ee",
-  "theme_color": "#e85826",
+  "background_color": "#1d130d",
+  "theme_color": "#1d130d",
   "icons": [
     {
       "src": "icon-192.png",
